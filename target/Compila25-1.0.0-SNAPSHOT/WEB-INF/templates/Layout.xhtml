@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ui="http://java.sun.com/jsf/facelets"
+      xmlns:h="http://java.sun.com/jsf/html"
+      xmlns:p="http://primefaces.org/ui">
+
+<h:head>
+    <title>Compilador Didáctico</title>
+    <meta charset="UTF-8" />
+<h:outputStylesheet library="clientes" name="styles/layout.css" />
+</h:head>
+
+<h:body>
+    <h:form id="mainForm">
+        <div class="header-bar">
+            <h1>📘 Compilador Didáctico - FPUNE</h1>
+        </div>
+
+        <p:growl id="growl" showDetail="true" />
+
+        <div class="content-panel markdown-style">
+            <ui:insert name="content" />
+        </div>
+    </h:form>
+</h:body>
+</html>
